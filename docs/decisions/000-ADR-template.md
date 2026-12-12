@@ -1,4 +1,4 @@
-# ADR 001 - Operand Architecture
+# ADR 000 - TEMPLATE
 
 ## Context
 
