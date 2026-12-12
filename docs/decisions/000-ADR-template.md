@@ -1,8 +1,5 @@
 # ADR 001 - Operand Architecture
 
-Date:
-Status: Proposed
-
 ## Context
 
 ## Alternatives
@@ -10,7 +7,5 @@ Status: Proposed
 ## Decision
 
 ## Rationale
-
-## Consequences
 
 ## References
